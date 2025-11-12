@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MotivateMe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #ff6e7f, #bfe9ff);
+      color: #333;
+    }
+    .hero {
+      position: relative;
+      background: url('https://source.unsplash.com/1600x900/?inspiration,sunrise') no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0,0,0,0.6);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 2s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    h1 {
+      font-size: 3.5em;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.5em;
+      max-width: 600px;
+      margin: auto;
+    }
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .section h2 {
+      font-size: 2em;
+      margin-bottom: 30px;
+    }
+    .books, .videos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .book, .video {
+      width: 300px;
+      background: white;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .book:hover, .video:hover {
+      transform: scale(1.05);
+    }
+    .book img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .video iframe {
+      width: 100%;
+      height: 180px;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <div class="hero-content">
+      <h1>MotivateMe</h1>
+      <p>"Dream big. Start small. Act now."</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>📚 Featured Books</h2>
+    <div class="books">
+      <div class="book">
+        <img src="https://source.unsplash.com/300x400/?book,motivation" alt="Book Cover">
+        <h3>Rise & Shine</h3>
+        <p>Daily inspiration to fuel your goals.</p>
+      </div>
+      <div class="book">
+        <img src="https://source.unsplash.com/300x400/?book,success" alt="Book Cover">
+        <h3>Unstoppable</h3>
+        <p>Stories that spark your inner fire.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🎥 Watch & Get Inspired</h2>
+    <div class="videos">
+      <div class="video">
+        <iframe src="https://www.youtube.com/embed/ZXsQAXx_ao0" frameborder="0" allowfullscreen></iframe>
+        <p>Why Do We Fall – Motivational Video</p>
+      </div>
+      <div class="video">
+        <iframe src="https://www.youtube.com/embed/wnHW6o8WMas" frameborder="0" allowfullscreen></iframe>
+        <p>Unbroken – Never Give Up</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 MotivateMe | Designed with ❤️ in Pakistan</p>
+  </footer>
+
+</body>
+</html>
